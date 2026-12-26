@@ -1,0 +1,115 @@
+title: Satu proyek, [satu bilik]{.text-primary}.
+description: Bilikode memberi setiap proyek versi Bun, Node, Rust, Go, PHP, Python, atau Flutter-nya sendiri. Nyalakan dengan satu tombol, tanpa mengatur PATH dan tanpa bentrok dengan proyek lain.
+seo:
+  title: 'Bilikode: satu proyek, satu bilik'
+  description: Aplikasi Windows gratis untuk menjalankan proyek Nuxt, Laravel, Go, Rust, Python, Tauri, dan Flutter dengan versi alat yang terpisah per proyek.
+hero:
+  headline: Gratis untuk Windows
+  links:
+    - label: Unduh untuk Windows
+      to: '/#unduh'
+      icon: i-lucide-download
+      size: xl
+    - label: Baca panduan
+      to: /panduan/mulai
+      icon: i-lucide-book-open
+      size: xl
+      color: neutral
+      variant: subtle
+  image:
+    src: /tangkapan/bilik.png
+    alt: Daftar proyek di Bilikode dengan dua proyek sedang menyala di port berbeda
+sections:
+  - id: fitur
+    title: Versinya dibaca dari proyek Anda
+    description: Bilikode membaca package.json, go.mod, composer.json, rust-toolchain.toml, dan berkas sejenis. Versi yang diminta dipakai hanya untuk proyek itu.
+    orientation: horizontal
+    image:
+      src: /tangkapan/unduh.png
+      alt: Dialog Bilikode menawarkan versi Bun yang diperlukan proyek
+    features:
+      - title: Diunduh saat diperlukan
+        description: Alat yang belum ada diunduh dari situs resminya dan dicocokkan dengan hash SHA-256 sebelum dipasang.
+        icon: i-lucide-shield-check
+      - title: Dua versi berjalan bersamaan
+        description: Proyek lama memakai Bun 1.2, proyek baru memakai Bun 1.4. Keduanya tidak saling tahu.
+        icon: i-lucide-layers-2
+      - title: Laptop tidak berubah
+        description: PATH Windows, pemasangan lama, dan paket global Anda tidak disentuh.
+        icon: i-lucide-laptop
+  - id: proyek-baru
+    title: Proyek baru cukup nama dan stack
+    description: Pilih Nuxt, Next.js, Laravel, Go, atau stack lain. Bilikode menyiapkan alatnya, membuat proyek dengan pembuat resmi, memasang paket, lalu menyalakannya.
+    orientation: horizontal
+    reverse: true
+    image:
+      src: /tangkapan/proyek-baru.png
+      alt: Formulir proyek baru berisi nama dan pilihan stack per kelompok
+    features:
+      - title: 47 stack siap pakai
+        description: Dari Nuxt, Next.js, dan Astro sampai Laravel, Django, Gin, Tauri, Electron, dan Flutter.
+        icon: i-lucide-boxes
+      - title: Versi langsung dikunci
+        description: Versi alat ditulis ke dalam proyek, jadi rekan tim memakai versi yang sama.
+        icon: i-lucide-lock
+  - id: log
+    title: Mati berarti benar-benar mati
+    description: Semua proses milik satu bilik dikelompokkan oleh Windows. Saat dimatikan, tidak ada node.exe atau port yang tertinggal.
+    orientation: horizontal
+    image:
+      src: /tangkapan/log.png
+      alt: Log sebuah proyek yang sedang menyala di Bilikode
+    features:
+      - title: Port bentrok ditangani
+        description: Bila port sudah dipakai, Bilikode menyebut pemakainya dan menawarkan port lain yang kosong.
+        icon: i-lucide-plug-zap
+      - title: Log bisa dicari
+        description: Keluaran setiap proyek terpisah, bisa dicari dan disalin.
+        icon: i-lucide-scroll-text
+      - title: Terminal dan VS Code
+        description: Keduanya terbuka dengan versi alat milik proyek tersebut.
+        icon: i-lucide-terminal
+  - id: disk
+    title: Kosongkan disk tanpa waswas
+    description: Lihat folder mana yang paling besar, lalu hapus yang memang bisa dibuat ulang seperti node_modules dan target.
+    orientation: horizontal
+    reverse: true
+    image:
+      src: /tangkapan/disk.png
+      alt: Halaman Disk berisi ukuran folder proyek, cache, dan alat
+    features:
+      - title: Kode Anda dijaga
+        description: Halaman Disk menolak folder berisi berkas terlacak Git. Menghapus satu proyek utuh harus Anda setujui dengan mengetik namanya.
+        icon: i-lucide-shield
+      - title: Semua di satu folder
+        description: Alat, cache, dan paket global tersimpan di folder yang Anda pilih, misalnya E:\Bilikode.
+        icon: i-lucide-folder
+stack:
+  title: Yang sudah didukung
+  description: Java dan basis data belum tersedia.
+  items:
+    - { nama: Bun, ikon: i-simple-icons-bun }
+    - { nama: Node, ikon: i-simple-icons-nodedotjs }
+    - { nama: pnpm, ikon: i-simple-icons-pnpm }
+    - { nama: Rust, ikon: i-simple-icons-rust }
+    - { nama: Go, ikon: i-simple-icons-go }
+    - { nama: PHP, ikon: i-simple-icons-php }
+    - { nama: Python, ikon: i-simple-icons-python }
+    - { nama: Flutter, ikon: i-simple-icons-flutter }
+unduh:
+  title: Unduh Bilikode
+  description: Untuk Windows 10 dan 11 64-bit. Pembaruan berikutnya ditawarkan dari dalam aplikasi.
+faq:
+  title: Pertanyaan yang sering muncul
+  description: Belum terjawab? Tulis di halaman masalah GitHub.
+  items:
+    - label: Apakah Bun atau Node yang sudah terpasang harus dihapus?
+      content: Tidak. Bilikode tidak memakai dan tidak mengubahnya. Anda boleh tetap memakainya di luar Bilikode.
+    - label: Apa bedanya dengan Docker?
+      content: Bilikode memisahkan versi alat, paket global, dan proses langsung di Windows, tanpa mesin virtual. Ringan, tetapi bukan pengaman untuk menjalankan kode yang tidak dipercaya.
+    - label: Apakah kode atau isi .env saya dikirim ke internet?
+      content: Tidak. Bilikode hanya membaca nama variabel di .env, dan tidak punya server sendiri.
+    - label: Kenapa Windows menampilkan peringatan saat memasang?
+      content: Installernya belum ditandatangani sertifikat berbayar. Installer dibangun GitHub Actions dari kode sumber yang terbuka, dan hash-nya bisa dicocokkan di halaman rilis.
+    - label: Apakah basis data seperti MySQL didukung?
+      content: Belum. Proyek Laravel baru memakai SQLite, jadi langsung berjalan tanpa server basis data.

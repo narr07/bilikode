@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+@import "@fontsource-variable/geist";
+@import "@fontsource-variable/geist-mono";
+
+@theme static {
+  --font-sans: "Geist Variable", "Segoe UI", sans-serif;
+  --font-mono: "Geist Mono Variable", Consolas, monospace;
+}
+
+:root {
+  --ui-primary: var(--ui-color-primary-700);
+  /* Kuning bawaan terlalu pucat untuk teks di latar terang. */
+  --ui-warning: var(--ui-color-warning-700);
+}
+.dark {
+  --ui-primary: var(--ui-color-primary-400);
+  --ui-warning: var(--ui-color-warning-400);
+}
